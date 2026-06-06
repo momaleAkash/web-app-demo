@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#07111f"/>
+      <stop offset="100%" stop-color="#0d1b31"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.3" cy="0.2" r="0.7">
+      <stop offset="0%" stop-color="#d6b36a" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#d6b36a" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect width="1200" height="630" fill="url(#glow)"/>
+  <rect x="80" y="80" width="1040" height="470" rx="32" fill="rgba(255,255,255,0.06)" stroke="rgba(214,179,106,0.28)"/>
+  <text x="140" y="240" fill="#f7f3e8" font-family="Georgia, serif" font-size="68">Infinity Academy</text>
+  <text x="140" y="320" fill="#f2dd9b" font-family="Arial, sans-serif" font-size="32" letter-spacing="4">SPOKEN ENGLISH &amp; IELTS CLASSES</text>
+  <text x="140" y="400" fill="#b2bfd3" font-family="Arial, sans-serif" font-size="28">Confidence-led coaching for fluency, exams, and career growth.</text>
+</svg>
